@@ -155,6 +155,48 @@ All components are fully responsive and work seamlessly across:
 - Desktop screens
 - Large displays
 
+## 🚀 Quick Deploy
+
+### Deploy to Vercel (Recommended)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/shadcn-angular-tokens-boilerplate)
+
+### Manual Deployment
+See [DEPLOYMENT.md](./DEPLOYMENT.md) for detailed deployment instructions.
+
+## 📁 Project Structure
+
+```
+src/
+├── app/
+│   ├── globals.css          # Design token CSS variables
+│   ├── layout.tsx           # Root layout with Source Sans Pro
+│   └── page.tsx            # Component showcase
+├── components/ui/           # 40+ shadcn/ui components
+├── hooks/                   # Custom React hooks
+└── lib/                     # Utility functions
+```
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 🙏 Acknowledgments
+
+- **shadcn/ui** - Incredible component library
+- **Tailwind CSS** - Utility-first CSS framework
+- **Next.js** - React framework
+- **Radix UI** - Unstyled, accessible components
+
 ---
 
 **Ready to build amazing interfaces with consistent design tokens!** 🎨✨
+
+**Star ⭐ this repo if it helped you build faster!**
