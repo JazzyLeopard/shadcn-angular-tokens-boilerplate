@@ -1,0 +1,230 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: 'Source Sans Pro', sans-serif;
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  /* Design Token Colors - Space Cadet */
+  --color-space-cadet-0: #BDBFC6;
+  --color-space-cadet-50: #445188;
+  --color-space-cadet-100: #3E497A;
+  --color-space-cadet-200: #37416D;
+  --color-space-cadet-300: #30385F;
+  --color-space-cadet-400: #293051;
+  --color-space-cadet-500: #212741;
+  --color-space-cadet-600: #1B2036;
+  --color-space-cadet-700: #151829;
+  --color-space-cadet-800: #0E101B;
+  --color-space-cadet-900: #07080E;
+
+  /* Design Token Colors - Vista Blue */
+  --color-vista-blue-0: #EFF3FB;
+  --color-vista-blue-50: #DEE7F7;
+  --color-vista-blue-100: #CEDBF3;
+  --color-vista-blue-200: #BDD0EF;
+  --color-vista-blue-300: #ADC4EB;
+  --color-vista-blue-400: #9CB8E7;
+  --color-vista-blue-500: #8BACE3;
+  --color-vista-blue-600: #7CA0DF;
+  --color-vista-blue-700: #6B94DB;
+  --color-vista-blue-800: #5B88D7;
+  --color-vista-blue-900: #4A7DD3;
+
+  /* Design Token Colors - Tiffany Blue */
+  --color-tiffany-blue-0: #F1F9F9;
+  --color-tiffany-blue-50: #C5E7E7;
+  --color-tiffany-blue-400: #8BD0D0;
+  --color-tiffany-blue-500: #7DCACA;
+  --color-tiffany-blue-600: #6EC4C4;
+}
+
+:root {
+  /* Border radius - using your button radius */
+  --radius: 0.3125rem; /* 5px - matches core.radius.button.primary */
+
+  /* shadcn/ui CSS variables mapped to your design tokens */
+  /* Background & Foreground */
+  --background: oklch(1 0 0); /* #FFFFFF - grays.0 */
+  --foreground: oklch(0.145 0 0); /* #222222 - grays.800 */
+
+  /* Card */
+  --card: oklch(1 0 0); /* #FFFFFF - grays.0 */
+  --card-foreground: oklch(0.145 0 0); /* #222222 - grays.800 */
+
+  /* Popover */
+  --popover: oklch(1 0 0); /* #FFFFFF - grays.0 */
+  --popover-foreground: oklch(0.145 0 0); /* #222222 - grays.800 */
+
+  /* Primary - Space Cadet */
+  --primary: oklch(0.205 0.08 266.79); /* #212741 - space-cadet.500 */
+  --primary-foreground: oklch(0.985 0 0); /* #FAFAFA - grays.50 */
+
+  /* Secondary - Vista Blue */
+  --secondary: oklch(0.7 0.11 250.27); /* #8BACE3 - vista-blue.500 */
+  --secondary-foreground: oklch(0.205 0.08 266.79); /* #212741 - space-cadet.500 */
+
+  /* Muted */
+  --muted: oklch(0.97 0 0); /* #EEEEEE - grays.100 */
+  --muted-foreground: oklch(0.556 0 0); /* #666666 - grays.600 */
+
+  /* Accent - Tiffany Blue (Highlight) */
+  --accent: oklch(0.78 0.07 179.79); /* #7DCACA - tiffany-blue.500 */
+  --accent-foreground: oklch(0.205 0.08 266.79); /* #212741 - space-cadet.500 */
+
+  /* Destructive - Madder (Error) */
+  --destructive: oklch(0.4 0.24 15.96); /* #A31621 - madder.500 */
+  --destructive-foreground: oklch(0.985 0 0); /* #FAFAFA - grays.50 */
+
+  /* Border */
+  --border: oklch(0.922 0 0); /* #CCCCCC - grays.200 */
+  --input: oklch(0.97 0 0); /* #EEEEEE - grays.100 */
+  --ring: oklch(0.205 0.08 266.79); /* #212741 - space-cadet.500 */
+
+  /* Chart colors using your palette */
+  --chart-1: oklch(0.205 0.08 266.79); /* space-cadet.500 */
+  --chart-2: oklch(0.7 0.11 250.27); /* vista-blue.500 */
+  --chart-3: oklch(0.78 0.07 179.79); /* tiffany-blue.500 */
+  --chart-4: oklch(0.4 0.24 15.96); /* madder.500 */
+  --chart-5: oklch(0.55 0.18 56.87); /* ochre.500 */
+
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0.08 266.79);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0.08 266.79);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  /* Dark mode variants (optional - using darker shades from your palette) */
+  --background: oklch(0.08 0.08 266.79); /* #0E101B - space-cadet.800 */
+  --foreground: oklch(0.985 0 0); /* #FAFAFA - grays.50 */
+
+  --card: oklch(0.12 0.08 266.79); /* #151829 - space-cadet.700 */
+  --card-foreground: oklch(0.985 0 0); /* #FAFAFA - grays.50 */
+
+  --popover: oklch(0.12 0.08 266.79); /* #151829 - space-cadet.700 */
+  --popover-foreground: oklch(0.985 0 0); /* #FAFAFA - grays.50 */
+
+  --primary: oklch(0.78 0.02 266.79); /* #BDBFC6 - space-cadet.0 */
+  --primary-foreground: oklch(0.205 0.08 266.79); /* #212741 - space-cadet.500 */
+
+  --secondary: oklch(0.25 0.08 266.79); /* #30385F - space-cadet.300 */
+  --secondary-foreground: oklch(0.985 0 0); /* #FAFAFA - grays.50 */
+
+  --muted: oklch(0.16 0.08 266.79); /* #1B2036 - space-cadet.600 */
+  --muted-foreground: oklch(0.708 0 0); /* #AAAAAA - grays.300 */
+
+  --accent: oklch(0.78 0.07 179.79); /* #7DCACA - tiffany-blue.500 */
+  --accent-foreground: oklch(0.08 0.08 266.79); /* #0E101B - space-cadet.800 */
+
+  --destructive: oklch(0.6 0.24 15.96); /* #E42848 - madder.100 */
+  --destructive-foreground: oklch(0.985 0 0); /* #FAFAFA - grays.50 */
+
+  --border: oklch(0.25 0.08 266.79); /* #30385F - space-cadet.300 */
+  --input: oklch(0.16 0.08 266.79); /* #1B2036 - space-cadet.600 */
+  --ring: oklch(0.78 0.02 266.79); /* #BDBFC6 - space-cadet.0 */
+
+  --sidebar: oklch(0.205 0.08 266.79);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Source Sans Pro', sans-serif;
+  }
+}
+
+/* Additional component-specific overrides using your design tokens */
+@layer components {
+  /* Button variants that automatically use your design tokens */
+  .btn-highlight {
+    @apply bg-accent text-accent-foreground hover:bg-accent/90;
+  }
+
+  /* Custom typography classes from your design tokens */
+  .text-display-1 {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 300;
+    font-size: 6rem; /* 96px */
+    line-height: 130%;
+  }
+
+  .text-display-2 {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 300;
+    font-size: 3.75rem; /* 60px */
+    line-height: 130%;
+  }
+
+  .text-heading-1 {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 400;
+    font-size: 3rem; /* 48px */
+    line-height: 130%;
+  }
+
+  .text-label-1 {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 700;
+    font-size: 1rem; /* 16px */
+    line-height: 130%;
+  }
+
+  .text-button {
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 400;
+    font-size: 0.875rem; /* 14px */
+    line-height: 150%;
+    text-transform: uppercase;
+  }
+}
